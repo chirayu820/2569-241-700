@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up</title>
+</head>
+<body>
+
+  <p align="right">
+    <button type="button">X</button>
+  </p>
+
+  <h1 align="center">SIGN UP</h1>
+
+  <form action="#" method="post">
+    
+    <p>
+      <label for="first_name"><b>First Name</b></label><br>
+      <input type="text" id="first_name" name="first_name">
+    </p>
+
+    <p>
+      <label><b>Birthday</b></label><br>
+      
+      <select name="year">
+        <option value="">Year</option>
+        <option value="2005">2005</option>
+        <option value="2004">2004</option>
+        <option value="2003">2003</option>
+        <option value="2002">2002</option>
+        <option value="2001">2001</option>
+        <option value="2000">2000</option>
+      </select>
+
+      <select name="month">
+        <option value="">Month</option>
+        <option value="01">January</option>
+        <option value="02">February</option>
+        <option value="03">March</option>
+        <option value="04">April</option>
+        <option value="05">May</option>
+        <option value="06">June</option>
+        <option value="07">July</option>
+        <option value="08">August</option>
+        <option value="09">September</option>
+        <option value="10">October</option>
+        <option value="11">November</option>
+        <option value="12">December</option>
+      </select>
+
+      <select name="day">
+        <option value="">Day</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+      </select>
+    </p>
+
+    <p>
+      <label for="mobile"><b>Mobile Number</b></label><br>
+      <input type="tel" id="mobile" name="mobile" placeholder="e.g. 00 1234 5678" size="45">
+    </p>
+
+    <p>
+      <label for="email"><b>Email</b></label><br>
+      <input type="email" id="email" name="email" placeholder="Email">
+      <input type="email" name="confirm_email" placeholder="Confirm Email">
+    </p>
+
+    <p>
+      <label for="password"><b>Password</b></label><br>
+      <input type="password" id="password" name="password" placeholder="Password">
+      <input type="password" name="confirm_password" placeholder="Confirm Password"><br>
+      <small>The password must be 8-20 characters long and contain both letters and numbers.</small>
+    </p>
+
+    <p>
+      <input type="radio" id="agree" name="agree">
+      <label for="agree">
+        I agree to the <a href="#">Terms and Conditions</a> and <a href="#">Privacy Policy</a>
+      </label>
+    </p>
+
+    <p>
+      <button type="submit">REQUEST VERIFICATION CODE</button>
+    </p>
+
+  </form>
+
+</body>
+</html>
